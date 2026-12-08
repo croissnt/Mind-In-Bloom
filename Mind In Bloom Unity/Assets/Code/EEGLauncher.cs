@@ -18,7 +18,7 @@ public class EEGLauncher : MonoBehaviour
     {
         mainProc = Launch("main.py");
         yield return new WaitForSeconds(delayBetween);
-        bandProc = Launch("tools/band-OSC.py");        
+        bandProc = Launch("tools/band-OSC.py");
     }
 
     Process Launch(string script)
