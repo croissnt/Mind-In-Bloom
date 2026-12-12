@@ -10,7 +10,7 @@ A consumer EEG headset streams brain activity into Unity, which turns it into an
   </a>
 </p>
 
-<p align="center"><a href="docs/demo.mp4"><b>▶ Watch the full demo (about 55 seconds)</b></a></p>
+<img width="970" height="541" alt="image" src="https://github.com/user-attachments/assets/996f66da-e23b-4b3c-9c7b-f96d15375437" />
 
 ## What it does
 
